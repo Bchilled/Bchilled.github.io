@@ -206,6 +206,18 @@
       "endSeconds": 16930,
       "notes": "Local broadcaster footage visually sampled at countdown 3, throughout the display, and finale. Ends before post-show test screen.",
       "stats": "66-minute midnight fireworks replay"
+    },
+    {
+      "id": "paris",
+      "city": "Paris",
+      "country": "France",
+      "time": "2026-12-31T23:00:00Z",
+      "type": "Fireworks",
+      "source": "France Télévisions · official broadcast via Associated Press",
+      "url": "https://www.youtube.com/watch?v=pGXeWvbp6Ao",
+      "youtubeId": "pGXeWvbp6Ao",
+      "notes": "Fireworks visible from the opening frame through the end of this 10-minute replay, with brief presenter inset and wide views of the Arc de Triomphe.",
+      "stats": "10 min 12 sec"
     }
   ],
   "excludedShows": [
