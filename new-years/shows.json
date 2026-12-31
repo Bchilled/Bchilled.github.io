@@ -6,10 +6,12 @@
       "country": "New Zealand",
       "time": "2026-12-31T11:00:00Z",
       "type": "Fireworks",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/video/2026/12/31/new-zealand-welcomes-2027-with-fireworks-over-aucklands-sky-tower",
-      "notes": "Sky Tower",
-      "stats": "5.5 min (organizer's announced display)"
+      "source": "Global News",
+      "url": "https://www.youtube.com/watch?v=g9cPH_54YD8",
+      "notes": "Sky Tower fireworks and Harbour Bridge light show.",
+      "stats": "5.5 min (organizer's announced display)",
+      "alternateUrl": "https://www.euronews.com/video/2026/12/31/new-zealand-welcomes-2027-with-fireworks-over-aucklands-sky-tower",
+      "youtubeId": "g9cPH_54YD8"
     },
     {
       "id": "sydney",
@@ -29,9 +31,11 @@
       "country": "South Korea",
       "time": "2026-12-31T15:00:00Z",
       "type": "Fireworks & lasers",
-      "source": "ABC News",
-      "url": "https://abcnews.com/video/139282569/",
-      "notes": "Lotte World Tower"
+      "source": "Reuters",
+      "url": "https://www.youtube.com/watch?v=xf2yNTfqI3s",
+      "notes": "Lotte World Tower countdown broadcast replay: fireworks, lasers and facade projections.",
+      "alternateUrl": "https://abcnews.com/video/139282569/",
+      "youtubeId": "xf2yNTfqI3s"
     },
     {
       "id": "hong-kong-drones",
@@ -39,10 +43,12 @@
       "country": "China",
       "time": "2026-12-31T16:00:00Z",
       "type": "Drone show",
-      "source": "ABC Australia",
-      "url": "https://www.abc.net.au/news/2026-12-31/hong-kong-welcomes-2027-with-largest-ever-drone-show/107547014",
-      "notes": "5,000 drones; pre-midnight display (time shown is city midnight, not show start).",
-      "stats": "5,000 drones"
+      "source": "Al Jazeera",
+      "url": "https://www.youtube.com/watch?v=x7DRHXFKCY4",
+      "notes": "5,000 drones on December 30 in anticipation of 2027; highlight of the 15-minute show.",
+      "stats": "5,000 drones · 15 minutes",
+      "alternateUrl": "https://www.abc.net.au/news/2026-12-31/hong-kong-welcomes-2027-with-largest-ever-drone-show/107547014",
+      "youtubeId": "x7DRHXFKCY4"
     },
     {
       "id": "tokyo",
@@ -73,10 +79,12 @@
       "country": "China",
       "time": "2026-12-31T16:00:00Z",
       "type": "Fireworks & lights",
-      "source": "ABC News",
-      "url": "https://abcnews.com/video/139282876/",
-      "notes": "Victoria Harbour midnight display; 4-minute highlight (separate from drone show).",
-      "stats": "15 min announced · 4:14 ABC highlight"
+      "source": "Discover Hong Kong / HKTB",
+      "url": "https://www.youtube.com/watch?v=9ZmGmObEO5g",
+      "notes": "Official countdown broadcast replay; Victoria Harbour fireworks. Earlier ABC highlight available via source fallback.",
+      "stats": "15-minute display",
+      "alternateUrl": "https://abcnews.com/video/139282876/",
+      "youtubeId": "9ZmGmObEO5g"
     },
     {
       "id": "singapore-marina-bay",
