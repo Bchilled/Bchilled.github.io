@@ -1,0 +1,45 @@
+{
+  "shows": [
+    {
+      "id": "auckland",
+      "city": "Auckland",
+      "country": "New Zealand",
+      "time": "2026-12-31T11:00:00Z",
+      "type": "Fireworks",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/31/new-zealand-welcomes-2027-with-fireworks-over-aucklands-sky-tower",
+      "notes": "Sky Tower"
+    },
+    {
+      "id": "sydney",
+      "city": "Sydney",
+      "country": "Australia",
+      "time": "2026-12-31T13:00:00Z",
+      "type": "Fireworks",
+      "source": "ABC iview",
+      "url": "https://www.youtube.com/watch?v=Yw0beiLfFWQ",
+      "notes": "Harbour Bridge and Opera House",
+      "youtubeId": "Yw0beiLfFWQ"
+    },
+    {
+      "id": "seoul",
+      "city": "Seoul",
+      "country": "South Korea",
+      "time": "2026-12-31T15:00:00Z",
+      "type": "Fireworks & lasers",
+      "source": "ABC News",
+      "url": "https://abcnews.com/video/139282569/",
+      "notes": "Lotte World Tower"
+    },
+    {
+      "id": "hong-kong-drones",
+      "city": "Hong Kong",
+      "country": "China",
+      "time": "2026-12-31T16:00:00Z",
+      "type": "Drone show",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-31/hong-kong-welcomes-2027-with-largest-ever-drone-show/107547014",
+      "notes": "5,000 drones; pre-midnight display (time shown is city midnight, not show start)."
+    }
+  ]
+}
