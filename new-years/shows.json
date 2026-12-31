@@ -100,6 +100,28 @@
       "youtubeId": "FJpnZQj431U",
       "notes": "ICONSIAM Chao Phraya river fireworks; countdown broadcast replay.",
       "stats": "1.4 km fireworks display announced"
+    },
+    {
+      "id": "beijing",
+      "city": "Beijing",
+      "country": "China",
+      "time": "2026-12-31T16:00:00Z",
+      "type": "Light show & countdown",
+      "source": "Reuters countdown broadcast",
+      "url": "https://www.youtube.com/watch?v=_uOddTFTVgo",
+      "youtubeId": "_uOddTFTVgo",
+      "notes": "Great Wall at Badaling and Big Bell Temple ceremony; includes a laser drum and augmented reality presentation. Countdown broadcast replay."
+    },
+    {
+      "id": "chongqing",
+      "city": "Chongqing",
+      "country": "China",
+      "time": "2026-12-31T16:00:00Z",
+      "type": "Drone light show",
+      "source": "Hualong / Chongqing official media",
+      "url": "https://www.cqnews.net/c/6169/7910/web/content_1588128478867841024.html",
+      "notes": "Official broadcast archive, in Chinese. Highlight features a giant robot and butterfly; scheduled show began 23:45 local.",
+      "stats": "10,000 drones announced · approx. 30 min planned"
     }
   ]
 }
