@@ -8,11 +8,12 @@
       "type": "Fireworks",
       "source": "Auckland display replay · DRM News",
       "url": "https://www.youtube.com/watch?v=VhNqXVAOUgk&t=37s",
-      "notes": "Visual timeline confirms dark skyline at 35s and first fireworks at 40s. Starts at 37s, before first display; brief audience cuts remain.",
+      "notes": "Visual samples show actual fireworks from 40s through the finale; short cuts to bridge and audience. Omit closing title.",
       "stats": "5.5 min (organizer's announced display)",
       "alternateUrl": "https://www.1news.co.nz/2027/01/01/happy-new-year-sky-tower-fireworks-kick-off-2027-with-a-bang/",
       "youtubeId": "VhNqXVAOUgk",
-      "alternateSource": "New Zealand's 1News (6:16 video)"
+      "alternateSource": "New Zealand's 1News (6:16 video)",
+      "endSeconds": 368
     },
     {
       "id": "sydney",
@@ -35,11 +36,12 @@
       "time": "2026-12-31T15:00:00Z",
       "type": "Fireworks & lasers",
       "source": "Lotte World Mall · official event broadcast",
-      "url": "https://www.youtube.com/watch?v=Y4HXRJtrZBM&t=5388s",
-      "notes": "Official video timeline shows countdown numeral 1 at 5390 seconds.",
+      "url": "https://www.youtube.com/watch?v=Y4HXRJtrZBM&t=5037s",
+      "notes": "Official event's first lakeside fireworks appear by 5040s, before midnight. Includes laser effects, main tower fireworks and finale.",
       "alternateUrl": "https://www.youtube.com/watch?v=xf2yNTfqI3s",
       "youtubeId": "Y4HXRJtrZBM",
-      "stats": "16-minute show · 28,000 fireworks announced"
+      "stats": "16-minute show · 28,000 fireworks announced",
+      "endSeconds": 5995
     },
     {
       "id": "hong-kong-drones",
@@ -48,8 +50,8 @@
       "time": "2026-12-31T16:00:00Z",
       "type": "Drone show",
       "source": "DotDotNews Hong Kong · full drone display",
-      "url": "https://www.youtube.com/watch?v=xiyP1oZAzUY",
-      "notes": "Widescreen complete replay of 5,000-drone performance on December 30.",
+      "url": "https://www.youtube.com/watch?v=xiyP1oZAzUY&t=22s",
+      "notes": "Visual samples confirm first drone formations appear at 25s and actual formations throughout.",
       "stats": "5,000 drones · 15 minutes",
       "alternateUrl": "https://www.dotdotnews.com/a/202612/31/AP6b35ceefe4b0769bc1d20d54.html",
       "youtubeId": "xiyP1oZAzUY",
@@ -64,7 +66,8 @@
       "source": "Tokyo Nighttime Project",
       "url": "https://www.youtube.com/watch?v=PXCP5F2GEd0&t=864s",
       "youtubeId": "PXCP5F2GEd0",
-      "notes": "Visual timeline shows clear Rainbow Bridge at 860s and full fireworks at 870s."
+      "notes": "Visual samples show fireworks and illuminated water fountains from 870s through the display.",
+      "endSeconds": 1280
     },
     {
       "id": "taipei",
@@ -75,9 +78,10 @@
       "source": "TTV News Taiwan · complete countdown coverage",
       "url": "https://www.youtube.com/watch?v=eU_FmspT3F4&t=280s",
       "youtubeId": "eU_FmspT3F4",
-      "notes": "Visual timeline shows countdown 2 at 280s, fireworks follow.",
+      "notes": "Countdown 2 is visible at 280s; stage pyro followed by Taipei 101 fireworks. End before subsequent concert.",
       "stats": "Approximately 6 minutes · 5 chapters",
-      "alternateUrl": "https://www.youtube.com/watch?v=XiRMrpNm1R8"
+      "alternateUrl": "https://www.youtube.com/watch?v=XiRMrpNm1R8",
+      "endSeconds": 646
     },
     {
       "id": "hong-kong-fireworks",
@@ -87,10 +91,11 @@
       "type": "Fireworks & lights",
       "source": "Discover Hong Kong / HKTB",
       "url": "https://www.youtube.com/watch?v=9ZmGmObEO5g&t=2917s",
-      "notes": "Official countdown broadcast replay; Victoria Harbour fireworks. Earlier ABC highlight available via source fallback.",
+      "notes": "Actual fireworks appear by 2920s and continue over Victoria Harbour; capped to 15-minute display.",
       "stats": "15-minute display",
       "alternateUrl": "https://abcnews.com/video/139282876/",
-      "youtubeId": "9ZmGmObEO5g"
+      "youtubeId": "9ZmGmObEO5g",
+      "endSeconds": 3822
     },
     {
       "id": "singapore-marina-bay",
@@ -112,22 +117,13 @@
       "country": "Thailand",
       "time": "2026-12-31T17:00:00Z",
       "type": "Fireworks",
-      "source": "ICONSIAM · official Bangkok countdown",
-      "url": "https://www.youtube.com/watch?v=gb88OJ8A-IM&t=25846s",
-      "youtubeId": "gb88OJ8A-IM",
-      "notes": "Official 4K event broadcast, starts shortly before the midnight show.",
-      "stats": "1.4 km fireworks display announced"
-    },
-    {
-      "id": "chongqing",
-      "city": "Chongqing",
-      "country": "China",
-      "time": "2026-12-31T16:00:00Z",
-      "type": "Drone light show",
-      "source": "Hualong / Chongqing official media",
-      "url": "https://www.cqnews.net/c/6169/7910/web/content_1588128478867841024.html",
-      "notes": "Official broadcast archive, in Chinese. Highlight features a giant robot and butterfly; scheduled show began 23:45 local.",
-      "stats": "10,000 drones announced · approx. 30 min planned"
+      "source": "Associated Press · Bangkok fireworks replay",
+      "url": "https://www.youtube.com/watch?v=dMjmZSQEACQ&t=12s",
+      "youtubeId": "dMjmZSQEACQ",
+      "notes": "Visual footage sampled throughout 11-minute replay, first launch visible at 15s. Correct city and year; landscape camera remains on river.",
+      "stats": "11 min 10 sec recording · 1.4 km fireworks announced",
+      "alternateUrl": "https://www.youtube.com/watch?v=gb88OJ8A-IM&t=25846s",
+      "alternateSource": "ICONSIAM original event broadcast (full livestream)"
     },
     {
       "id": "hanoi",
@@ -135,10 +131,14 @@
       "country": "Vietnam",
       "time": "2026-12-31T17:00:00Z",
       "type": "Fireworks",
-      "source": "VnExpress",
-      "url": "https://e.vnexpress.net/evolution/news/fireworks-light-up-vietnam-as-millions-welcome-2027-5162367.html",
-      "notes": "Video is under the 00:06 update, 'Fireworks light up Hanoi as capital welcomes 2027'. Hoan Kiem Lake.",
-      "stats": "Approximately 15 min (VnExpress)"
+      "source": "HTV Hanoi · official midnight fireworks",
+      "url": "https://www.youtube.com/watch?v=Z2IpW0TdplU&t=19797s",
+      "notes": "Visual timeline verifies actual aerial footage from 19800 seconds. Local live broadcast includes occasional audience/performer cuts.",
+      "stats": "Approximately 15 min (VnExpress)",
+      "youtubeId": "Z2IpW0TdplU",
+      "endSeconds": 20700,
+      "alternateUrl": "https://e.vnexpress.net/evolution/news/fireworks-light-up-vietnam-as-millions-welcome-2027-5162367.html",
+      "alternateSource": "VnExpress local report and short video"
     },
     {
       "id": "kuala-lumpur",
@@ -160,20 +160,22 @@
       "source": "TTV News Taiwan",
       "url": "https://www.youtube.com/watch?v=-6fN3CMpabQ&t=105s",
       "youtubeId": "-6fN3CMpabQ",
-      "notes": "Visual timeline shows countdown 8 at 100s; show begins at approximately 108s.",
-      "stats": "13 min 14 sec"
+      "notes": "Countdown at 100s; fireworks display starts at 108s and lasts 13m14s; broadcaster occasionally cuts to spectators.",
+      "stats": "13 min 14 sec",
+      "endSeconds": 902
     },
     {
       "id": "jakarta",
       "city": "Jakarta",
       "country": "Indonesia",
       "time": "2026-12-31T17:00:00Z",
-      "type": "Drones, lights & fireworks",
+      "type": "Fireworks & lights",
       "source": "Jakarta New Year event broadcast",
-      "url": "https://www.youtube.com/watch?v=t95XFKi6L2k&t=28406s",
+      "url": "https://www.youtube.com/watch?v=t95XFKi6L2k&t=28427s",
       "youtubeId": "t95XFKi6L2k",
-      "notes": "Visual timeline shows countdown 9 at 28400s and stage at 28410s as midnight arrives; fireworks and drone footage follows.",
-      "stats": "2,027 drones"
+      "notes": "Midnight lights and fireworks visible in aerial footage at 28430, 28460 and 28520 seconds. Earlier drone show is separate; cut before return to music stage.",
+      "stats": "Midnight fireworks and lights · short display segment",
+      "endSeconds": 28570
     },
     {
       "id": "singapore-pokemon-drones",
@@ -200,6 +202,19 @@
       "youtubeId": "_uOddTFTVgo",
       "notes": "Great Wall at Badaling and Big Bell Temple ceremony; includes a laser drum and augmented reality presentation. Countdown broadcast replay.",
       "excludedReason": "Official New Year event was a bell/drum ceremony rather than a verified fireworks/drone display. Removed from festival ratings; any stored vote is preserved."
+    },
+    {
+      "id": "chongqing",
+      "city": "Chongqing",
+      "country": "China",
+      "time": "2026-12-31T16:00:00Z",
+      "type": "Drone light show",
+      "source": "Hualong / Chongqing official media",
+      "url": "https://www.cqnews.net/c/6169/7910/web/content_1588128478867841024.html",
+      "notes": "Official broadcast archive, in Chinese. Highlight features a giant robot and butterfly; scheduled show began 23:45 local.",
+      "stats": "10,000 drones announced · approx. 30 min planned",
+      "embedUrl": "https://hlzb.cqnews.net/cloud/a/embed/1798680830248147",
+      "excludedReason": "Publisher embed located, but 4-hour replay cannot be reliably cued to the actual drone performance. Hold until a verified display-only embed is available."
     }
   ]
 }
