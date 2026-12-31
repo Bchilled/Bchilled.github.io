@@ -184,9 +184,19 @@
       "url": "https://www.youtube.com/watch?v=t95XFKi6L2k&t=28406s",
       "youtubeId": "t95XFKi6L2k",
       "notes": "Visual timeline shows countdown 9 at 28400s and stage at 28410s as midnight arrives; fireworks and drone footage follows.",
-      "stats": "2,027 drones",
-      "alternateUrl": "https://www.youtube.com/watch?v=72Q101CZSYk",
-      "alternateSource": "IDX Channel Jakarta drone clip"
+      "stats": "2,027 drones"
+    },
+    {
+      "id": "singapore-pokemon-drones",
+      "city": "Singapore",
+      "country": "Singapore",
+      "time": "2026-12-31T16:01:00Z",
+      "type": "Pokémon drone show",
+      "source": "CNA Singapore · full drone show",
+      "url": "https://www.youtube.com/watch?v=xuznTTTn6tg&t=47s",
+      "youtubeId": "xuznTTTn6tg",
+      "notes": "Surprise Pokémon drone show following Marina Bay midnight fireworks. Visual timeline confirms first Pikachu formation appears between 45s and 50s.",
+      "stats": "10 min 22 sec recording"
     }
   ]
 }
