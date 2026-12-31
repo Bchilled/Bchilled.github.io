@@ -8,7 +8,8 @@
       "type": "Fireworks",
       "source": "Euronews",
       "url": "https://www.euronews.com/video/2026/12/31/new-zealand-welcomes-2027-with-fireworks-over-aucklands-sky-tower",
-      "notes": "Sky Tower"
+      "notes": "Sky Tower",
+      "stats": "5.5 min (organizer's announced display)"
     },
     {
       "id": "sydney",
@@ -19,7 +20,8 @@
       "source": "ABC iview",
       "url": "https://www.youtube.com/watch?v=Yw0beiLfFWQ",
       "notes": "Harbour Bridge and Opera House",
-      "youtubeId": "Yw0beiLfFWQ"
+      "youtubeId": "Yw0beiLfFWQ",
+      "stats": "12 min planned · over 40,000 pyrotechnic effects announced"
     },
     {
       "id": "seoul",
@@ -39,7 +41,8 @@
       "type": "Drone show",
       "source": "ABC Australia",
       "url": "https://www.abc.net.au/news/2026-12-31/hong-kong-welcomes-2027-with-largest-ever-drone-show/107547014",
-      "notes": "5,000 drones; pre-midnight display (time shown is city midnight, not show start)."
+      "notes": "5,000 drones; pre-midnight display (time shown is city midnight, not show start).",
+      "stats": "5,000 drones"
     },
     {
       "id": "tokyo",
@@ -61,7 +64,8 @@
       "source": "YouTube / Taiwan 101 broadcast",
       "url": "https://www.youtube.com/watch?v=XiRMrpNm1R8",
       "youtubeId": "XiRMrpNm1R8",
-      "notes": "Taipei 101: Illuminate the Future Together. Approximately six-minute show."
+      "notes": "Taipei 101: Illuminate the Future Together. Approximately six-minute show.",
+      "stats": "Approximately 6 minutes · 5 chapters"
     },
     {
       "id": "hong-kong-fireworks",
@@ -71,7 +75,8 @@
       "type": "Fireworks & lights",
       "source": "ABC News",
       "url": "https://abcnews.com/video/139282876/",
-      "notes": "Victoria Harbour midnight display; 4-minute highlight (separate from drone show)."
+      "notes": "Victoria Harbour midnight display; 4-minute highlight (separate from drone show).",
+      "stats": "15 min announced · 4:14 ABC highlight"
     },
     {
       "id": "singapore-marina-bay",
@@ -93,7 +98,8 @@
       "source": "YouTube / Thailand countdown",
       "url": "https://www.youtube.com/watch?v=FJpnZQj431U",
       "youtubeId": "FJpnZQj431U",
-      "notes": "ICONSIAM Chao Phraya river fireworks; countdown broadcast replay."
+      "notes": "ICONSIAM Chao Phraya river fireworks; countdown broadcast replay.",
+      "stats": "1.4 km fireworks display announced"
     }
   ]
 }
