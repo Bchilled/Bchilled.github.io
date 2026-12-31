@@ -1,195 +1,22 @@
 <!doctype html>
-<!--
-  brentsnow.ca — homepage
-  Version: 2.4.0
-  CHANGELOG
-  2.4.0 (2026-10-30) — Added: Site inspection to "What I build" (three columns). Fixed: the
-         services grid had an inline two-column style that overrode the phone layout, so it
-         never went to one column. Files touched: index.html (changelog, .tiers CSS, services).
-  2.3.0 (2026-10-30) — Removed all personal details: stats row, work-history section
-         and its nav link, dated career claims, home town. Files touched: index.html.
-  2.2.0 (2026-10-28) — Services list only built products.
-  2.1.0 (2026-10-28) — Title and headline; free website demo links.
-  2.0.0 (2026-10-28) — Rebuilt layout.
--->
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Brent Snow</title>
-  <meta name="description" content="Brent Snow builds apps and websites for service and construction companies: crew tracking, GPS site check-ins, photo proof of work and customer logins.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
-  <style>
-    /* Palette: job-site dark. Asphalt base, concrete greys, one safety-amber accent
-       used only for actions and key numbers. Layout: offer first, proof second. */
-    :root {
-      --asphalt:#15191C; --asphalt-2:#1D2327; --line:#2E363C; --concrete:#A9B2B8; --white:#F2F4F5;
-      --amber:#F2A516; --amber-ink:#1B1405; --paper:#F3F5F4; --ink:#15191C; --steel:#55616A; --rule:#D3D9DC;
-    }
-    * { box-sizing:border-box; }
-    html { scroll-behavior:smooth; }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
-    body { margin:0; font-family:"Archivo",system-ui,sans-serif; font-size:1.0625rem; line-height:1.6; color:var(--ink); background:var(--paper); }
-    a { color:inherit; }
-    :focus-visible { outline:3px solid var(--amber); outline-offset:3px; }
-    img { max-width:100%; display:block; }
-    .wrap { max-width:72rem; margin:0 auto; padding-left:max(20px, env(safe-area-inset-left)); padding-right:max(20px, env(safe-area-inset-right)); }
-
-    /* ---------- Top bar ---------- */
-    .bar { background:var(--asphalt); color:var(--white); }
-    .bar .wrap { display:flex; align-items:center; gap:1.5rem; padding-block:1rem; }
-    .bar .name { font-variation-settings:"wdth" 120; font-weight:800; font-size:1.15rem; text-decoration:none; margin-right:auto; }
-    .bar nav { display:flex; gap:1.5rem; font-weight:600; font-size:0.95rem; }
-    .bar nav a { text-decoration:none; color:var(--concrete); }
-    .bar nav a:hover { color:var(--white); }
-    @media (max-width:640px) { .bar nav a:not(.keep) { display:none; } }
-
-    /* ---------- Hero: what I do + buttons, with the real app beside it ---------- */
-    .hero { background:var(--asphalt); color:var(--white); overflow:hidden; }
-    .hero .wrap { display:grid; grid-template-columns:1.1fr 0.9fr; gap:3rem; align-items:center; padding-block:4rem 0; }
-    .role { color:var(--amber); font-weight:700; font-size:1rem; margin:0 0 1rem; }
-    h1 { font-variation-settings:"wdth" 118; font-weight:850; font-size:clamp(2.4rem,5.4vw,4.4rem); line-height:1.02; letter-spacing:-0.02em; margin:0 0 1.25rem; text-wrap:balance; }
-    .hero p.lede { color:var(--concrete); font-size:1.2rem; max-width:34rem; margin:0 0 2rem; }
-    .ctas { display:flex; flex-wrap:wrap; gap:0.75rem; margin-bottom:4rem; }
-    .btn { display:inline-flex; align-items:center; min-height:52px; padding:0 1.4rem; border-radius:8px; font-weight:700; text-decoration:none; }
-    .btn.primary { background:var(--amber); color:var(--amber-ink); }
-    .btn.secondary { border:2px solid var(--line); color:var(--white); }
-    .btn.secondary:hover { border-color:var(--concrete); }
-    /* Two phones from the live demo, overlapped, bleeding off the bottom of the hero */
-    .phones { position:relative; height:540px; align-self:end; }
-    .phone { position:absolute; width:250px; border-radius:28px; border:8px solid #000; overflow:hidden; box-shadow:0 30px 60px rgba(0,0,0,.5); background:#000; }
-    .phone img { width:100%; height:auto; }
-    .phone.a { left:0; top:30px; transform:rotate(-4deg); }
-    .phone.b { right:0; top:0; transform:rotate(3deg); }
-    .phones figcaption { position:absolute; bottom:12px; left:0; right:0; text-align:center; font-size:0.85rem; color:var(--concrete); }
-
-    /* ---------- Stats: real numbers from the work history ---------- */
-    .stats { background:var(--asphalt-2); color:var(--white); border-top:1px solid var(--line); }
-    .stats .wrap { display:grid; grid-template-columns:repeat(4,1fr); }
-    .stat { padding:1.75rem 1.25rem 1.75rem 0; }
-    .stat + .stat { padding-left:1.25rem; border-left:1px solid var(--line); }
-    .stat b { display:block; font-variation-settings:"wdth" 120; font-weight:850; font-size:clamp(2rem,4vw,2.8rem); line-height:1; color:var(--amber); font-variant-numeric:tabular-nums; }
-    .stat span { display:block; margin-top:0.5rem; color:var(--concrete); font-size:0.95rem; line-height:1.4; }
-
-    /* ---------- Sections on light ground ---------- */
-    section.block { padding-block:5rem; }
-    h2 { font-variation-settings:"wdth" 115; font-weight:800; font-size:clamp(1.8rem,3.6vw,2.6rem); line-height:1.1; margin:0 0 0.75rem; text-wrap:balance; }
-    .intro { color:var(--steel); max-width:40rem; margin:0 0 2.5rem; font-size:1.125rem; }
-
-    /* What you get: four tiers, the core of the offer */
-    .tiers { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--rule); border:1px solid var(--rule); border-radius:12px; overflow:hidden; }
-    .tier { background:#fff; padding:1.5rem; display:flex; flex-direction:column; }
-    .tier h3 { font-variation-settings:"wdth" 110; font-size:1.25rem; margin:0 0 0.5rem; }
-    .tier p { color:var(--steel); margin:0 0 1rem; font-size:1rem; }
-    .tier ul { margin:0 0 1.25rem; padding-left:1.1rem; color:var(--ink); font-size:0.97rem; }
-    .tier a { margin-top:auto; font-weight:700; color:#1F5FBF; }
-
-    /* Live demo feature: big screenshot + what it does */
-    .demo { display:grid; grid-template-columns:1.2fr 1fr; gap:3rem; align-items:center; }
-    .demo .shot { border-radius:12px; overflow:hidden; border:1px solid var(--rule); box-shadow:0 20px 40px rgba(21,25,28,.12); }
-    .demo ul { padding-left:1.1rem; margin:0 0 1.75rem; }
-    .demo li { margin:0.35rem 0; }
-    .tag { display:inline-block; font-size:0.85rem; font-weight:700; background:var(--amber); color:var(--amber-ink); padding:0.15rem 0.6rem; border-radius:99px; margin-bottom:0.75rem; }
-    .btn.dark { background:var(--ink); color:#fff; }
-
-    /* Background: short and factual */
-    .bg { display:grid; grid-template-columns:1fr 1.4fr; gap:3rem; }
-    .bg dl { margin:0; display:grid; grid-template-columns:auto 1fr; gap:0.6rem 1.5rem; }
-    .bg dt { font-weight:700; white-space:nowrap; }
-    .bg dd { margin:0; color:var(--steel); }
-
-    /* Closing call to action */
-    .closer { background:var(--asphalt); color:var(--white); }
-    .closer .wrap { padding-block:4.5rem; display:flex; flex-wrap:wrap; gap:2rem; align-items:center; justify-content:space-between; }
-    .closer h2 { margin:0; max-width:24ch; }
-    .closer p { color:var(--concrete); margin:0.5rem 0 0; }
-    footer { background:var(--asphalt); color:var(--concrete); border-top:1px solid var(--line); font-size:0.9rem; }
-    footer .wrap { padding-block:1.5rem; display:flex; flex-wrap:wrap; gap:1rem; justify-content:space-between; }
-
-    /* ---------- Responsive ---------- */
-    @media (max-width:900px) {
-      .hero .wrap { grid-template-columns:1fr; padding-top:3rem; }
-      .ctas { margin-bottom:2rem; }
-      .phones { height:420px; max-width:420px; width:100%; margin:0 auto; }
-      .phone { width:200px; }
-      .stats .wrap { grid-template-columns:1fr 1fr; }
-      .stat:nth-child(3) { padding-left:0; border-left:none; }
-      .stat:nth-child(n+3) { border-top:1px solid var(--line); }
-      .tiers { grid-template-columns:1fr; }
-      .demo, .bg { grid-template-columns:1fr; gap:2rem; }
-    }
-    @media (max-width:520px) {
-      .tiers { grid-template-columns:1fr; }
-      .phone { width:170px; }
-      .phones { height:360px; }
-      .bg dl { grid-template-columns:1fr; gap:0.1rem; }
-      .bg dd { margin-bottom:0.6rem; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>Big Sexy Giant Killer</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;background:#000;overflow:hidden}
+main{height:100vh;height:100dvh;width:100vw}
+h1{margin:0;width:100%;height:100%;font-size:0}
+.desktop,.mobile{height:100%;width:100%;display:grid;grid-auto-rows:1fr}
+.mobile{display:none}
+svg{display:block;width:100%;height:100%;min-height:0;background:#000;color:#fff}
+svg:nth-child(even){background:#fff;color:#000}
+text{fill:currentColor;font-family:Impact,"Arial Black","Helvetica Neue",Arial,sans-serif;font-size:310px;font-weight:1000;letter-spacing:-.025em}
+@media(max-aspect-ratio:1/1){.desktop{display:none}.mobile{display:grid}}
+</style>
 </head>
-<body>
-
-  <div class="bar"><div class="wrap">
-    <a class="name" href="/">Brent Snow</a>
-    <nav aria-label="Main"><a href="#services">Services</a><a href="/apps/crewline/">Live demo</a><a href="/website-demo/">Free website demo</a><a class="keep" href="/apps/#quote">Get a quote</a></nav>
-  </div></div>
-
-  <!-- HERO: the offer in one line, two actions, and the real product beside it -->
-  <header class="hero"><div class="wrap">
-    <div>
-      <p class="role">AI Operations Manager · Construction and Field Service</p>
-      <h1>I find the problems in your operation and build the solutions</h1>
-      <p class="lede">Apps and websites for service and construction companies. Track your crews, prove the work was done, and stop running the business from group texts.</p>
-      <div class="ctas"><a class="btn primary" href="/apps/#quote">Get a quote</a><a class="btn secondary" href="/apps/crewline/">Try the live demo</a></div>
-    </div>
-    <figure class="phones" aria-label="Screens from the crew tracker demo">
-      <div class="phone a"><img src="/img/app-crew-route.jpg" alt="Crew app showing today's route, the next stop and a clock-out button" width="647" height="1400"></div>
-      <div class="phone b"><img src="/img/app-customer-visit.jpg" alt="Customer portal showing a completed visit with verified arrival time and before and after photos" width="642" height="1400"></div>
-    </figure>
-  </div></header>
-
-  <main>
-    <!-- SERVICES: get what you want -->
-    <section class="block" id="services"><div class="wrap">
-      <h2>What I build</h2>
-      <div class="tiers">
-        <div class="tier"><h3>Crew tracker</h3><p>For companies with crews out on sites every day.</p>
-          <ul><li>Daily routes with directions</li><li>Site clock in and out, checked by GPS</li><li>Before and after photos on every job</li><li>Schedules, hours and payroll export</li><li>A login for your customers to see their visits</li></ul>
-          <a href="/apps/crewline/">Try the live demo</a></div>
-        <div class="tier"><h3>Site inspection</h3><p>For companies that check sites on a schedule and report to clients.</p>
-          <ul><li>Checklists on a phone, Pass, Fail or N/A</li><li>Photos and notes on anything that fails</li><li>Location checked at every site</li><li>Signed reports clients can view or print</li><li>Every failed item tracked until it's fixed</li></ul>
-          <a href="/apps/site-inspection/">See the app and live demo</a></div>
-        <div class="tier"><h3>Business websites</h3><p>For trades that need customers to find them and call.</p>
-          <ul><li>Your services, towns and job photos</li><li>Tap-to-call on phones</li><li>An estimate form that emails you</li><li>A free demo before you pay anything</li></ul>
-          <a href="/website-demo/">Get a free website demo</a></div>
-      </div>
-    </div></section>
-
-    <!-- LIVE DEMO: proof it works -->
-    <section class="block" style="padding-top:0"><div class="wrap demo">
-      <div class="shot"><img src="/img/app-schedule.jpg" alt="Owner schedule showing each crew member's jobs for the week" width="900" height="605" loading="lazy"></div>
-      <div>
-        <span class="tag">Live demo</span>
-        <h2>Crew tracker</h2>
-        <ul>
-          <li>Each crew member gets today's route, in order, with directions</li>
-          <li>Clock in and out at each site, checked against the site's GPS location</li>
-          <li>Before and after photos on every job</li>
-          <li>Schedule by day, week or month, with hours ready for payroll</li>
-          <li>Customers log in to see their visits, photos and times</li>
-        </ul>
-        <a class="btn dark" href="/apps/crewline/">Open the demo</a>
-      </div>
-    </div></section>
-  </main>
-
-  <!-- CLOSER: one more chance to act -->
-  <section class="closer"><div class="wrap">
-    <div><h2>Tell me what's slowing your crews down</h2><p>I'll reply by email with a quote.</p></div>
-    <a class="btn primary" href="/apps/#quote">Get a quote</a>
-  </div></section>
-  <footer><div class="wrap"><span>© 2026 Brent Snow</span></div></footer>
-</body>
+<body><main><h1 aria-label="Big sexy giant killer"><span class="desktop"><svg class="" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><text x="500" y="261" text-anchor="middle" textLength="960" lengthAdjust="spacingAndGlyphs">BIG SEXY</text></svg><svg class="" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><text x="500" y="261" text-anchor="middle" textLength="960" lengthAdjust="spacingAndGlyphs">GIANT KILLER</text></svg></span><span class="mobile"><svg class="" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><text x="500" y="261" text-anchor="middle" textLength="960" lengthAdjust="spacingAndGlyphs">BIG</text></svg><svg class="" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><text x="500" y="261" text-anchor="middle" textLength="960" lengthAdjust="spacingAndGlyphs">SEXY</text></svg><svg class="" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><text x="500" y="261" text-anchor="middle" textLength="960" lengthAdjust="spacingAndGlyphs">GIANT</text></svg><svg class="" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><text x="500" y="261" text-anchor="middle" textLength="960" lengthAdjust="spacingAndGlyphs">KILLER</text></svg></span></h1></main></body>
 </html>
