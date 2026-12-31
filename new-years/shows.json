@@ -35,7 +35,7 @@
       "time": "2026-12-31T15:00:00Z",
       "type": "Fireworks & lasers",
       "source": "Lotte World Mall · official event broadcast",
-      "url": "https://www.youtube.com/watch?v=Y4HXRJtrZBM",
+      "url": "https://www.youtube.com/watch?v=Y4HXRJtrZBM&t=5372s",
       "notes": "Full official countdown broadcast replay, not a news highlight.",
       "alternateUrl": "https://www.youtube.com/watch?v=xf2yNTfqI3s",
       "youtubeId": "Y4HXRJtrZBM",
@@ -47,12 +47,13 @@
       "country": "China",
       "time": "2026-12-31T16:00:00Z",
       "type": "Drone show",
-      "source": "Al Jazeera",
-      "url": "https://www.youtube.com/watch?v=x7DRHXFKCY4",
-      "notes": "5,000 drones on December 30 in anticipation of 2027; highlight of the 15-minute show.",
+      "source": "DotDotNews Hong Kong · full drone display",
+      "url": "https://www.youtube.com/watch?v=xiyP1oZAzUY",
+      "notes": "Widescreen complete replay of 5,000-drone performance on December 30.",
       "stats": "5,000 drones · 15 minutes",
-      "alternateUrl": "https://www.abc.net.au/news/2026-12-31/hong-kong-welcomes-2027-with-largest-ever-drone-show/107547014",
-      "youtubeId": "x7DRHXFKCY4"
+      "alternateUrl": "https://www.dotdotnews.com/a/202612/31/AP6b35ceefe4b0769bc1d20d54.html",
+      "youtubeId": "xiyP1oZAzUY",
+      "alternateSource": "Local publisher's full-show page"
     },
     {
       "id": "tokyo",
@@ -61,7 +62,7 @@
       "time": "2026-12-31T15:00:00Z",
       "type": "Fireworks & water show",
       "source": "Tokyo Nighttime Project",
-      "url": "https://www.youtube.com/watch?v=PXCP5F2GEd0",
+      "url": "https://www.youtube.com/watch?v=PXCP5F2GEd0&t=542s",
       "youtubeId": "PXCP5F2GEd0",
       "notes": "Official countdown stream replay. Public events and drones were cancelled due to weather; organizers approved a fireworks and fountain broadcast without spectators."
     },
@@ -72,7 +73,7 @@
       "time": "2026-12-31T16:00:00Z",
       "type": "Fireworks",
       "source": "TTV News Taiwan · complete countdown coverage",
-      "url": "https://www.youtube.com/watch?v=eU_FmspT3F4",
+      "url": "https://www.youtube.com/watch?v=eU_FmspT3F4&t=259s",
       "youtubeId": "eU_FmspT3F4",
       "notes": "Taipei 101: Illuminate the Future Together. Full six-minute fireworks display.",
       "stats": "Approximately 6 minutes · 5 chapters",
@@ -85,7 +86,7 @@
       "time": "2026-12-31T16:00:00Z",
       "type": "Fireworks & lights",
       "source": "Discover Hong Kong / HKTB",
-      "url": "https://www.youtube.com/watch?v=9ZmGmObEO5g",
+      "url": "https://www.youtube.com/watch?v=9ZmGmObEO5g&t=2905s",
       "notes": "Official countdown broadcast replay; Victoria Harbour fireworks. Earlier ABC highlight available via source fallback.",
       "stats": "15-minute display",
       "alternateUrl": "https://abcnews.com/video/139282876/",
@@ -98,9 +99,9 @@
       "time": "2026-12-31T16:00:00Z",
       "type": "Fireworks",
       "source": "Marina Bay Singapore · official broadcast",
-      "url": "https://www.youtube.com/watch?v=g092OWItdyI",
+      "url": "https://www.youtube.com/watch?v=g092OWItdyI&t=41818s",
       "youtubeId": "g092OWItdyI",
-      "notes": "Official ambient full countdown replay, including the midnight fireworks. Recording available for 24 hours, according to organizer.",
+      "notes": "Official ambient full countdown replay, including the midnight fireworks. Recording available for 24 hours, according to organizer. Replay positioned near midnight using recorded duration and end time.",
       "alternateUrl": "https://www.youtube.com/watch?v=Hv31B4M-pVA"
     },
     {
@@ -109,13 +110,11 @@
       "country": "Thailand",
       "time": "2026-12-31T17:00:00Z",
       "type": "Fireworks",
-      "source": "YouTube / Thailand countdown",
-      "url": "https://www.youtube.com/watch?v=FJpnZQj431U",
-      "youtubeId": "FJpnZQj431U",
-      "notes": "ICONSIAM Chao Phraya River fireworks. Local event replay available; longer broadcast.",
-      "stats": "1.4 km fireworks display announced",
-      "alternateUrl": "https://www.youtube.com/watch?v=gb88OJ8A-IM",
-      "alternateSource": "ICONSIAM countdown event broadcast"
+      "source": "ICONSIAM · official Bangkok countdown",
+      "url": "https://www.youtube.com/watch?v=gb88OJ8A-IM&t=25834s",
+      "youtubeId": "gb88OJ8A-IM",
+      "notes": "Official 4K event broadcast, starts shortly before the midnight show.",
+      "stats": "1.4 km fireworks display announced"
     },
     {
       "id": "beijing",
@@ -156,10 +155,10 @@
       "country": "Malaysia",
       "time": "2026-12-31T16:00:00Z",
       "type": "Fireworks",
-      "source": "NDTV World",
-      "url": "https://www.youtube.com/watch?v=r0EKFEun7nY",
-      "youtubeId": "r0EKFEun7nY",
-      "notes": "Petronas Towers countdown broadcast replay; light rain reported elsewhere in city."
+      "source": "Associated Press · Kuala Lumpur fireworks highlight",
+      "url": "https://www.youtube.com/watch?v=lCRFVyXUHeI",
+      "youtubeId": "lCRFVyXUHeI",
+      "notes": "Widescreen 2-minute 21-second replay; full local show not yet verified."
     },
     {
       "id": "new-taipei",
@@ -168,7 +167,7 @@
       "time": "2026-12-31T16:00:00Z",
       "type": "Fireworks",
       "source": "TTV News Taiwan",
-      "url": "https://www.youtube.com/watch?v=-6fN3CMpabQ",
+      "url": "https://www.youtube.com/watch?v=-6fN3CMpabQ&t=66s",
       "youtubeId": "-6fN3CMpabQ",
       "notes": "Early New Year display over Danjiang Bridge, between Tamsui and Bali. Started at 8:27 p.m. local.",
       "stats": "13 min 14 sec"
@@ -180,9 +179,9 @@
       "time": "2026-12-31T17:00:00Z",
       "type": "Drones, lights & fireworks",
       "source": "Jakarta New Year event broadcast",
-      "url": "https://www.youtube.com/watch?v=t95XFKi6L2k",
+      "url": "https://www.youtube.com/watch?v=t95XFKi6L2k&t=28391s",
       "youtubeId": "t95XFKi6L2k",
-      "notes": "Bundaran HI New Year celebrations including drone formations, lighting and fireworks. Full event stream replay.",
+      "notes": "Bundaran HI New Year celebrations including drone formations, lighting and fireworks. Full event stream replay. Replay positioned near midnight using recorded duration and end time.",
       "stats": "2,027 drones",
       "alternateUrl": "https://www.youtube.com/watch?v=72Q101CZSYk",
       "alternateSource": "IDX Channel Jakarta drone clip"
