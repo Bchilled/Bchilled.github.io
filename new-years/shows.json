@@ -8,10 +8,11 @@
       "type": "Fireworks",
       "source": "Global News",
       "url": "https://www.youtube.com/watch?v=g9cPH_54YD8",
-      "notes": "Sky Tower fireworks and Harbour Bridge light show.",
+      "notes": "Sky Tower and Harbour Bridge. Local 1News video also available.",
       "stats": "5.5 min (organizer's announced display)",
-      "alternateUrl": "https://www.euronews.com/video/2026/12/31/new-zealand-welcomes-2027-with-fireworks-over-aucklands-sky-tower",
-      "youtubeId": "g9cPH_54YD8"
+      "alternateUrl": "https://www.1news.co.nz/2027/01/01/happy-new-year-sky-tower-fireworks-kick-off-2027-with-a-bang/",
+      "youtubeId": "g9cPH_54YD8",
+      "alternateSource": "1News New Zealand (6:16 video)"
     },
     {
       "id": "sydney",
@@ -31,11 +32,12 @@
       "country": "South Korea",
       "time": "2026-12-31T15:00:00Z",
       "type": "Fireworks & lasers",
-      "source": "Reuters",
-      "url": "https://www.youtube.com/watch?v=xf2yNTfqI3s",
-      "notes": "Lotte World Tower countdown broadcast replay: fireworks, lasers and facade projections.",
-      "alternateUrl": "https://abcnews.com/video/139282569/",
-      "youtubeId": "xf2yNTfqI3s"
+      "source": "Lotte World Mall · official event broadcast",
+      "url": "https://www.youtube.com/watch?v=Y4HXRJtrZBM",
+      "notes": "Full official countdown broadcast replay, not a news highlight.",
+      "alternateUrl": "https://www.youtube.com/watch?v=xf2yNTfqI3s",
+      "youtubeId": "Y4HXRJtrZBM",
+      "stats": "16-minute show · 28,000 fireworks announced"
     },
     {
       "id": "hong-kong-drones",
@@ -67,11 +69,12 @@
       "country": "Taiwan",
       "time": "2026-12-31T16:00:00Z",
       "type": "Fireworks",
-      "source": "YouTube / Taiwan 101 broadcast",
-      "url": "https://www.youtube.com/watch?v=XiRMrpNm1R8",
-      "youtubeId": "XiRMrpNm1R8",
-      "notes": "Taipei 101: Illuminate the Future Together. Approximately six-minute show.",
-      "stats": "Approximately 6 minutes · 5 chapters"
+      "source": "TTV News Taiwan · complete countdown coverage",
+      "url": "https://www.youtube.com/watch?v=eU_FmspT3F4",
+      "youtubeId": "eU_FmspT3F4",
+      "notes": "Taipei 101: Illuminate the Future Together. Full six-minute fireworks display.",
+      "stats": "Approximately 6 minutes · 5 chapters",
+      "alternateUrl": "https://www.youtube.com/watch?v=XiRMrpNm1R8"
     },
     {
       "id": "hong-kong-fireworks",
@@ -106,8 +109,10 @@
       "source": "YouTube / Thailand countdown",
       "url": "https://www.youtube.com/watch?v=FJpnZQj431U",
       "youtubeId": "FJpnZQj431U",
-      "notes": "ICONSIAM Chao Phraya river fireworks; countdown broadcast replay.",
-      "stats": "1.4 km fireworks display announced"
+      "notes": "ICONSIAM Chao Phraya River fireworks. Local event replay available; longer broadcast.",
+      "stats": "1.4 km fireworks display announced",
+      "alternateUrl": "https://www.youtube.com/watch?v=gb88OJ8A-IM",
+      "alternateSource": "ICONSIAM countdown event broadcast"
     },
     {
       "id": "beijing",
@@ -152,6 +157,18 @@
       "url": "https://www.youtube.com/watch?v=r0EKFEun7nY",
       "youtubeId": "r0EKFEun7nY",
       "notes": "Petronas Towers countdown broadcast replay; light rain reported elsewhere in city."
+    },
+    {
+      "id": "new-taipei",
+      "city": "New Taipei",
+      "country": "Taiwan",
+      "time": "2026-12-31T16:00:00Z",
+      "type": "Fireworks",
+      "source": "TTV News Taiwan",
+      "url": "https://www.youtube.com/watch?v=-6fN3CMpabQ",
+      "youtubeId": "-6fN3CMpabQ",
+      "notes": "Early New Year display over Danjiang Bridge, between Tamsui and Bali. Started at 8:27 p.m. local.",
+      "stats": "13 min 14 sec"
     }
   ]
 }
