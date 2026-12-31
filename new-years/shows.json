@@ -193,6 +193,19 @@
       "youtubeId": "fDYrgSR5NF0",
       "stats": "65-second highlights",
       "notes": "Landscape display-only highlights, sampled from the first frame through the final wide shot; official full replay awaiting cue verification. Organizer confirmed the largest aerial fireworks shell record."
+    },
+    {
+      "id": "abu-dhabi",
+      "city": "Abu Dhabi",
+      "country": "United Arab Emirates",
+      "time": "2026-12-31T20:00:00Z",
+      "type": "Fireworks",
+      "source": "Gulf News · Sheikh Zayed Festival / Al Wathba",
+      "url": "https://www.youtube.com/watch?v=3yOUs-UXOsQ&t=12960s",
+      "youtubeId": "3yOUs-UXOsQ",
+      "endSeconds": 16930,
+      "notes": "Local broadcaster footage visually sampled at countdown 3, throughout the display, and finale. Ends before post-show test screen.",
+      "stats": "66-minute midnight fireworks replay"
     }
   ],
   "excludedShows": [
