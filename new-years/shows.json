@@ -127,28 +127,19 @@
       "alternateSource": "VnExpress local report and short video"
     },
     {
-      "id": "kuala-lumpur",
-      "city": "Kuala Lumpur",
-      "country": "Malaysia",
-      "time": "2026-12-31T16:00:00Z",
-      "type": "Fireworks",
-      "source": "Associated Press · Kuala Lumpur fireworks highlight",
-      "url": "https://www.youtube.com/watch?v=lCRFVyXUHeI",
-      "youtubeId": "lCRFVyXUHeI",
-      "notes": "Widescreen 2-minute 21-second replay; full local show not yet verified."
-    },
-    {
       "id": "new-taipei",
       "city": "New Taipei",
       "country": "Taiwan",
       "time": "2026-12-31T16:00:00Z",
       "type": "Fireworks",
-      "source": "TTV News Taiwan",
-      "url": "https://www.youtube.com/watch?v=-6fN3CMpabQ&t=105s",
-      "youtubeId": "-6fN3CMpabQ",
-      "notes": "Countdown at 100s; fireworks display starts at 108s and lasts 13m14s; broadcaster occasionally cuts to spectators.",
+      "source": "SETN Taiwan · Danjiang Bridge fireworks",
+      "url": "https://www.youtube.com/watch?v=FmJwDmItu2Y&t=159s",
+      "youtubeId": "FmJwDmItu2Y",
+      "notes": "Alternate local broadcast. Visual sample shows countdown 2 at 160s and actual fireworks at 190s. Prior TTV embedded player failed on Brent's device.",
       "stats": "13 min 14 sec",
-      "endSeconds": 902
+      "endSeconds": 957,
+      "alternateUrl": "https://www.youtube.com/watch?v=-6fN3CMpabQ&t=105s",
+      "alternateSource": "TTV original broadcast"
     },
     {
       "id": "jakarta",
@@ -216,6 +207,18 @@
       "youtubeId": "xiyP1oZAzUY",
       "alternateSource": "Local publisher's full-show page",
       "excludedReason": "Brent clarified December 30 performance is not part of the December 31 to January 1 New Year's Eve event."
+    },
+    {
+      "id": "kuala-lumpur",
+      "city": "Kuala Lumpur",
+      "country": "Malaysia",
+      "time": "2026-12-31T16:00:00Z",
+      "type": "Fireworks",
+      "source": "Associated Press · Kuala Lumpur fireworks highlight",
+      "url": "https://www.youtube.com/watch?v=lCRFVyXUHeI",
+      "youtubeId": "lCRFVyXUHeI",
+      "notes": "Widescreen 2-minute 21-second replay; full local show not yet verified.",
+      "excludedReason": "Low-visibility, smoke-obscured 141-second partial recording; temporarily removed until a clearer complete midnight display clip can be verified."
     }
   ]
 }
