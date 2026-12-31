@@ -40,6 +40,60 @@
       "source": "ABC Australia",
       "url": "https://www.abc.net.au/news/2026-12-31/hong-kong-welcomes-2027-with-largest-ever-drone-show/107547014",
       "notes": "5,000 drones; pre-midnight display (time shown is city midnight, not show start)."
+    },
+    {
+      "id": "tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "time": "2026-12-31T15:00:00Z",
+      "type": "Fireworks & water show",
+      "source": "Tokyo Nighttime Project",
+      "url": "https://www.youtube.com/watch?v=PXCP5F2GEd0",
+      "youtubeId": "PXCP5F2GEd0",
+      "notes": "Official countdown stream replay. Public events and drones were cancelled due to weather; organizers approved a fireworks and fountain broadcast without spectators."
+    },
+    {
+      "id": "taipei",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "time": "2026-12-31T16:00:00Z",
+      "type": "Fireworks",
+      "source": "YouTube / Taiwan 101 broadcast",
+      "url": "https://www.youtube.com/watch?v=XiRMrpNm1R8",
+      "youtubeId": "XiRMrpNm1R8",
+      "notes": "Taipei 101: Illuminate the Future Together. Approximately six-minute show."
+    },
+    {
+      "id": "hong-kong-fireworks",
+      "city": "Hong Kong",
+      "country": "China",
+      "time": "2026-12-31T16:00:00Z",
+      "type": "Fireworks & lights",
+      "source": "ABC News",
+      "url": "https://abcnews.com/video/139282876/",
+      "notes": "Victoria Harbour midnight display; 4-minute highlight (separate from drone show)."
+    },
+    {
+      "id": "singapore-marina-bay",
+      "city": "Singapore",
+      "country": "Singapore",
+      "time": "2026-12-31T16:00:00Z",
+      "type": "Fireworks",
+      "source": "YouTube / Marina Bay coverage",
+      "url": "https://www.youtube.com/watch?v=Hv31B4M-pVA",
+      "youtubeId": "Hv31B4M-pVA",
+      "notes": "Pre-midnight highlights of the four-part fireworks show. Midnight finale footage pending."
+    },
+    {
+      "id": "bangkok",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "time": "2026-12-31T17:00:00Z",
+      "type": "Fireworks",
+      "source": "YouTube / Thailand countdown",
+      "url": "https://www.youtube.com/watch?v=FJpnZQj431U",
+      "youtubeId": "FJpnZQj431U",
+      "notes": "ICONSIAM Chao Phraya river fireworks; countdown broadcast replay."
     }
   ]
 }
