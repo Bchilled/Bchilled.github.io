@@ -119,17 +119,6 @@
       "stats": "1.4 km fireworks display announced"
     },
     {
-      "id": "beijing",
-      "city": "Beijing",
-      "country": "China",
-      "time": "2026-12-31T16:00:00Z",
-      "type": "Light show & countdown",
-      "source": "Reuters countdown broadcast",
-      "url": "https://www.youtube.com/watch?v=_uOddTFTVgo",
-      "youtubeId": "_uOddTFTVgo",
-      "notes": "Great Wall at Badaling and Big Bell Temple ceremony; includes a laser drum and augmented reality presentation. Countdown broadcast replay."
-    },
-    {
       "id": "chongqing",
       "city": "Chongqing",
       "country": "China",
@@ -197,6 +186,20 @@
       "youtubeId": "xuznTTTn6tg",
       "notes": "Surprise Pokémon drone show following Marina Bay midnight fireworks. Visual timeline confirms first Pikachu formation appears between 45s and 50s.",
       "stats": "10 min 22 sec recording"
+    }
+  ],
+  "excludedShows": [
+    {
+      "id": "beijing",
+      "city": "Beijing",
+      "country": "China",
+      "time": "2026-12-31T16:00:00Z",
+      "type": "Light show & countdown",
+      "source": "Reuters countdown broadcast",
+      "url": "https://www.youtube.com/watch?v=_uOddTFTVgo",
+      "youtubeId": "_uOddTFTVgo",
+      "notes": "Great Wall at Badaling and Big Bell Temple ceremony; includes a laser drum and augmented reality presentation. Countdown broadcast replay.",
+      "excludedReason": "Official New Year event was a bell/drum ceremony rather than a verified fireworks/drone display. Removed from festival ratings; any stored vote is preserved."
     }
   ]
 }
