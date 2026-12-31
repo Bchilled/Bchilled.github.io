@@ -165,6 +165,22 @@
       "youtubeId": "xuznTTTn6tg",
       "notes": "Surprise Pokémon drone show following Marina Bay midnight fireworks. Visual timeline confirms first Pikachu formation appears between 45s and 50s.",
       "stats": "10 min 22 sec recording"
+    },
+    {
+      "id": "dubai",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "time": "2026-12-31T20:00:00Z",
+      "type": "Fireworks, drones & lights",
+      "source": "Emaar · Burj Khalifa official broadcast",
+      "url": "https://www.youtube.com/watch?v=e9eUa-Ab06Q&t=10777s",
+      "youtubeId": "e9eUa-Ab06Q",
+      "endSeconds": 11282,
+      "backupUrl": "https://www.youtube.com/watch?v=a8V3ogYx3ro&t=7s",
+      "backupSource": "Associated Press · same display",
+      "backupEndSeconds": 521,
+      "notes": "Official footage sampled from countdown through the finale; backup is the same display from a shorter replay. Both sources report embeddable availability.",
+      "stats": "About 8½ minutes"
     }
   ],
   "excludedShows": [
