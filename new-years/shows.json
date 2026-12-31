@@ -95,10 +95,11 @@
       "country": "Singapore",
       "time": "2026-12-31T16:00:00Z",
       "type": "Fireworks",
-      "source": "YouTube / Marina Bay coverage",
-      "url": "https://www.youtube.com/watch?v=Hv31B4M-pVA",
-      "youtubeId": "Hv31B4M-pVA",
-      "notes": "Pre-midnight highlights of the four-part fireworks show. Midnight finale footage pending."
+      "source": "Marina Bay Singapore · official broadcast",
+      "url": "https://www.youtube.com/watch?v=g092OWItdyI",
+      "youtubeId": "g092OWItdyI",
+      "notes": "Official ambient full countdown replay, including the midnight fireworks. Recording available for 24 hours, according to organizer.",
+      "alternateUrl": "https://www.youtube.com/watch?v=Hv31B4M-pVA"
     },
     {
       "id": "bangkok",
@@ -169,6 +170,20 @@
       "youtubeId": "-6fN3CMpabQ",
       "notes": "Early New Year display over Danjiang Bridge, between Tamsui and Bali. Started at 8:27 p.m. local.",
       "stats": "13 min 14 sec"
+    },
+    {
+      "id": "jakarta",
+      "city": "Jakarta",
+      "country": "Indonesia",
+      "time": "2026-12-31T17:00:00Z",
+      "type": "Drones, lights & fireworks",
+      "source": "Jakarta New Year event broadcast",
+      "url": "https://www.youtube.com/watch?v=t95XFKi6L2k",
+      "youtubeId": "t95XFKi6L2k",
+      "notes": "Bundaran HI New Year celebrations including drone formations, lighting and fireworks. Full event stream replay.",
+      "stats": "2,027 drones",
+      "alternateUrl": "https://www.youtube.com/watch?v=72Q101CZSYk",
+      "alternateSource": "IDX Channel Jakarta drone clip"
     }
   ]
 }
