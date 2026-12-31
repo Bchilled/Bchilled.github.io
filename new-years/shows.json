@@ -44,20 +44,6 @@
       "endSeconds": 5995
     },
     {
-      "id": "hong-kong-drones",
-      "city": "Hong Kong",
-      "country": "China",
-      "time": "2026-12-31T16:00:00Z",
-      "type": "Drone show",
-      "source": "DotDotNews Hong Kong · full drone display",
-      "url": "https://www.youtube.com/watch?v=xiyP1oZAzUY&t=22s",
-      "notes": "Visual samples confirm first drone formations appear at 25s and actual formations throughout.",
-      "stats": "5,000 drones · 15 minutes",
-      "alternateUrl": "https://www.dotdotnews.com/a/202612/31/AP6b35ceefe4b0769bc1d20d54.html",
-      "youtubeId": "xiyP1oZAzUY",
-      "alternateSource": "Local publisher's full-show page"
-    },
-    {
       "id": "tokyo",
       "city": "Tokyo",
       "country": "Japan",
@@ -215,6 +201,21 @@
       "stats": "10,000 drones announced · approx. 30 min planned",
       "embedUrl": "https://hlzb.cqnews.net/cloud/a/embed/1798680830248147",
       "excludedReason": "Publisher embed located, but 4-hour replay cannot be reliably cued to the actual drone performance. Hold until a verified display-only embed is available."
+    },
+    {
+      "id": "hong-kong-drones",
+      "city": "Hong Kong",
+      "country": "China",
+      "time": "2026-12-31T16:00:00Z",
+      "type": "Drone show",
+      "source": "DotDotNews Hong Kong · full drone display",
+      "url": "https://www.youtube.com/watch?v=xiyP1oZAzUY&t=22s",
+      "notes": "Visual samples confirm first drone formations appear at 25s and actual formations throughout.",
+      "stats": "5,000 drones · 15 minutes",
+      "alternateUrl": "https://www.dotdotnews.com/a/202612/31/AP6b35ceefe4b0769bc1d20d54.html",
+      "youtubeId": "xiyP1oZAzUY",
+      "alternateSource": "Local publisher's full-show page",
+      "excludedReason": "Brent clarified December 30 performance is not part of the December 31 to January 1 New Year's Eve event."
     }
   ]
 }
