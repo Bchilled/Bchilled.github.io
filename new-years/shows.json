@@ -352,6 +352,19 @@
       "endSeconds": 600,
       "notes": "Multiple aerial views of the waterfront and skyline with drones, lasers and fireworks. Focused on the display.",
       "stats": "10-minute replay"
+    },
+    {
+      "id": "vaughan-wonderland",
+      "city": "Vaughan (Canada’s Wonderland)",
+      "country": "Canada",
+      "time": "2027-01-01T01:00:00Z",
+      "type": "Fireworks & projections",
+      "source": "Sepand TTC Explorer",
+      "url": "https://www.youtube.com/watch?v=OzCm9Caf5hc&t=6520s",
+      "youtubeId": "OzCm9Caf5hc",
+      "endSeconds": 6665,
+      "notes": "The family-friendly 8 p.m. New Year countdown on Wonder Mountain, followed by fireworks and projections.",
+      "stats": "Early 8 p.m. countdown • approximately 2-minute fireworks"
     }
   ],
   "excludedShows": [
