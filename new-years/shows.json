@@ -247,6 +247,19 @@
       "endSeconds": 2010,
       "notes": "Midnight fireworks directly over the Brandenburg Gate. Timeline sampled throughout, including the beginning and finale. Street-level camera angle.",
       "stats": "4 min 20 sec"
+    },
+    {
+      "id": "lusail",
+      "city": "Lusail / Doha",
+      "country": "Qatar",
+      "time": "2026-12-31T21:00:00Z",
+      "type": "Fireworks & drones",
+      "source": "Associated Press · Lusail Boulevard",
+      "url": "https://www.youtube.com/watch?v=ihy7muMyr7U",
+      "youtubeId": "ihy7muMyr7U",
+      "endSeconds": 800,
+      "notes": "Replay starts during the midnight light display and includes the fireworks and drone formations through the finale. Ends before the stage performance.",
+      "stats": "13 min 20 sec"
     }
   ],
   "excludedShows": [
