@@ -404,6 +404,18 @@
       "endSeconds": 622,
       "notes": "Wide, distant fixed skyline view showing the waterfront bursts and CN Tower. The show begins near the start of this standalone recording; sampled timeline frames show fireworks through the finale.",
       "stats": "10-minute fireworks • synchronized CN Tower light show"
+    },
+    {
+      "id": "dallas",
+      "city": "Dallas",
+      "country": "United States",
+      "time": "2027-01-01T06:00:00Z",
+      "type": "Fireworks, drones & tower lights",
+      "source": "FOX 4 Dallas-Fort Worth",
+      "url": "https://www.youtube.com/watch?v=T48hiBawXwI",
+      "youtubeId": "T48hiBawXwI",
+      "notes": "The Reunion Tower Lone Star NYE show combines fireworks, illuminated tower and drone formations. Standalone local broadcast starts with the drones and includes the finale.",
+      "stats": "12-minute replay • 500 drones announced"
     }
   ],
   "excludedShows": [
