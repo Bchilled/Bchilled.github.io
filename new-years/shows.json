@@ -365,6 +365,32 @@
       "endSeconds": 6665,
       "notes": "The family-friendly 8 p.m. New Year countdown on Wonder Mountain, followed by fireworks and projections.",
       "stats": "Early 8 p.m. countdown • approximately 2-minute fireworks"
+    },
+    {
+      "id": "cape-town",
+      "city": "Cape Town",
+      "country": "South Africa",
+      "time": "2026-12-31T22:00:00Z",
+      "type": "Fireworks",
+      "source": "DRM News",
+      "url": "https://www.youtube.com/watch?v=ATSOf7OXbw0&t=545s",
+      "youtubeId": "ATSOf7OXbw0",
+      "endSeconds": 851,
+      "notes": "Fixed view across the V&A Waterfront harbour, from first bursts to the finale.",
+      "stats": "Approximately five-minute display"
+    },
+    {
+      "id": "rio-harry-potter-drones",
+      "city": "Rio de Janeiro – Harry Potter drones",
+      "country": "Brazil",
+      "time": "2027-01-01T03:00:00Z",
+      "type": "Drones",
+      "source": "Global News",
+      "url": "https://www.youtube.com/watch?v=5Rr2MRsE8ME&t=4s",
+      "youtubeId": "5Rr2MRsE8ME",
+      "endSeconds": 307,
+      "notes": "The separate Harry Potter-themed Copacabana drone display just before midnight, including the owl and sorting hat. Some text is seen from behind.",
+      "stats": "Approximately five-minute drone display"
     }
   ],
   "excludedShows": [
