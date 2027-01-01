@@ -260,6 +260,19 @@
       "endSeconds": 800,
       "notes": "Replay starts during the midnight light display and includes the fireworks and drone formations through the finale. Ends before the stage performance.",
       "stats": "13 min 20 sec"
+    },
+    {
+      "id": "madeira",
+      "city": "Funchal, Madeira",
+      "country": "Portugal",
+      "time": "2027-01-01T00:00:00Z",
+      "type": "Fireworks",
+      "source": "Madeira Airport Spotting · 4K local panorama",
+      "url": "https://www.youtube.com/watch?v=_hRjuNBQYXg&t=17753s",
+      "youtubeId": "_hRjuNBQYXg",
+      "endSeconds": 18240,
+      "notes": "Panoramic local recording of the eight-minute bay-wide display, cued at the final countdown and ending after the last bursts. Fireworks span dozens of sites around Funchal.",
+      "stats": "8 min 7 sec"
     }
   ],
   "excludedShows": [
