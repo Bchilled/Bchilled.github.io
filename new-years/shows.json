@@ -391,6 +391,19 @@
       "endSeconds": 307,
       "notes": "The separate Harry Potter-themed Copacabana drone display just before midnight, including the owl and sorting hat. Some text is seen from behind.",
       "stats": "Approximately five-minute drone display"
+    },
+    {
+      "id": "toronto",
+      "city": "Toronto",
+      "country": "Canada",
+      "time": "2027-01-01T05:00:00Z",
+      "type": "Fireworks & light show",
+      "source": "TorontoLive4k",
+      "url": "https://www.youtube.com/watch?v=6Qa5ceFXpDc&t=2s",
+      "youtubeId": "6Qa5ceFXpDc",
+      "endSeconds": 622,
+      "notes": "Wide, distant fixed skyline view showing the waterfront bursts and CN Tower. The show begins near the start of this standalone recording; sampled timeline frames show fireworks through the finale.",
+      "stats": "10-minute fireworks • synchronized CN Tower light show"
     }
   ],
   "excludedShows": [
