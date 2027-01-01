@@ -416,6 +416,18 @@
       "youtubeId": "T48hiBawXwI",
       "notes": "The Reunion Tower Lone Star NYE show combines fireworks, illuminated tower and drone formations. Standalone local broadcast starts with the drones and includes the finale.",
       "stats": "12-minute replay • 500 drones announced"
+    },
+    {
+      "id": "seattle",
+      "city": "Seattle",
+      "country": "United States",
+      "time": "2027-01-01T08:00:00Z",
+      "type": "Fireworks & light show",
+      "source": "KOMO News",
+      "url": "https://www.youtube.com/watch?v=J3zz8bLjP38&t=33s",
+      "youtubeId": "J3zz8bLjP38",
+      "notes": "Wide skyline camera focused on the Space Needle, with bright fireworks and changing colored lights. Some smoke develops during the show.",
+      "stats": "12-minute local replay"
     }
   ],
   "excludedShows": [
