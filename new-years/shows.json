@@ -273,6 +273,19 @@
       "endSeconds": 18240,
       "notes": "Panoramic local recording of the eight-minute bay-wide display, cued at the final countdown and ending after the last bursts. Fireworks span dozens of sites around Funchal.",
       "stats": "8 min 7 sec"
+    },
+    {
+      "id": "fortaleza",
+      "city": "Fortaleza",
+      "country": "Brazil",
+      "time": "2027-01-01T03:00:00Z",
+      "type": "Fireworks",
+      "source": "GB Imagens Aéreas · local aerial recording",
+      "url": "https://www.youtube.com/watch?v=o1xgH-f9M20&t=205s",
+      "youtubeId": "o1xgH-f9M20",
+      "endSeconds": 825,
+      "notes": "Full coastal display from an aerial vantage point, sampled at its first bursts, throughout and at the finale.",
+      "stats": "10 min 20 sec"
     }
   ],
   "excludedShows": [
