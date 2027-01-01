@@ -313,6 +313,45 @@
       "endSeconds": 1168,
       "notes": "Aerial view of the midnight fireworks over the Tagus River, from the beginning through the finale. Earlier countdown drone performance omitted.",
       "stats": "10 min 43 sec"
+    },
+    {
+      "id": "rio-de-janeiro",
+      "city": "Rio de Janeiro",
+      "country": "Brazil",
+      "time": "2027-01-01T03:00:00Z",
+      "type": "Fireworks",
+      "source": "Livestream Events",
+      "url": "https://www.youtube.com/watch?v=p0QTxX6OrmM&t=8s",
+      "youtubeId": "p0QTxX6OrmM",
+      "endSeconds": 737,
+      "notes": "Wide, fixed view of Copacabana Beach with fireworks stretching along the shoreline, including the finale.",
+      "stats": "12-minute fireworks display • 19 offshore barges"
+    },
+    {
+      "id": "barcelona",
+      "city": "Barcelona",
+      "country": "Spain",
+      "time": "2026-12-31T23:00:00Z",
+      "type": "Drones, fireworks & fountains",
+      "source": "Topher Amacna Trips",
+      "url": "https://www.youtube.com/watch?v=TAudEijfQd4&t=35s",
+      "youtubeId": "TAudEijfQd4",
+      "endSeconds": 1185,
+      "notes": "Street-level recording of the drone formations, illuminated fountains and fireworks at Montjuïc, including the finale.",
+      "stats": "Approx. 19-minute performance"
+    },
+    {
+      "id": "manama",
+      "city": "Manama",
+      "country": "Bahrain",
+      "time": "2026-12-31T21:00:00Z",
+      "type": "Drones, fireworks & lasers",
+      "source": "CNBC-TV18",
+      "url": "https://www.youtube.com/watch?v=X8cSoshs5MA",
+      "youtubeId": "X8cSoshs5MA",
+      "endSeconds": 600,
+      "notes": "Multiple aerial views of the waterfront and skyline with drones, lasers and fireworks. Focused on the display.",
+      "stats": "10-minute replay"
     }
   ],
   "excludedShows": [
