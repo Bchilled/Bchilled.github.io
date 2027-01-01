@@ -218,6 +218,22 @@
       "youtubeId": "pGXeWvbp6Ao",
       "notes": "Fireworks visible from the opening frame through the end of this 10-minute replay, with brief presenter inset and wide views of the Arc de Triomphe.",
       "stats": "10 min 12 sec"
+    },
+    {
+      "id": "london",
+      "city": "London",
+      "country": "United Kingdom",
+      "time": "2027-01-01T00:00:00Z",
+      "type": "Fireworks & lights",
+      "source": "BBC · official London Eye fireworks broadcast",
+      "url": "https://www.youtube.com/watch?v=M-HzzLqE8O0&t=65s",
+      "youtubeId": "M-HzzLqE8O0",
+      "endSeconds": 770,
+      "backupUrl": "https://www.youtube.com/watch?v=0J8WzpWNKJM&t=23s",
+      "backupEndSeconds": 750,
+      "backupSource": "Associated Press · London display",
+      "notes": "BBC timeline sampled around first bursts and through the illuminated finale; ends before post-show audience shots. AP backup also visually checked.",
+      "stats": "11 min 45 sec"
     }
   ],
   "excludedShows": [
