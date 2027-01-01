@@ -234,6 +234,19 @@
       "backupSource": "Associated Press · London display",
       "notes": "BBC timeline sampled around first bursts and through the illuminated finale; ends before post-show audience shots. AP backup also visually checked.",
       "stats": "11 min 45 sec"
+    },
+    {
+      "id": "berlin",
+      "city": "Berlin",
+      "country": "Germany",
+      "time": "2026-12-31T23:00:00Z",
+      "type": "Fireworks & lights",
+      "source": "DWS News · Brandenburg Gate",
+      "url": "https://www.youtube.com/watch?v=miFlTBFkFdM&t=1750s",
+      "youtubeId": "miFlTBFkFdM",
+      "endSeconds": 2010,
+      "notes": "Midnight fireworks directly over the Brandenburg Gate. Timeline sampled throughout, including the beginning and finale. Street-level camera angle.",
+      "stats": "4 min 20 sec"
     }
   ],
   "excludedShows": [
