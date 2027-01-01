@@ -187,12 +187,13 @@
       "city": "Ras Al Khaimah",
       "country": "United Arab Emirates",
       "time": "2026-12-31T20:00:00Z",
-      "type": "Fireworks & drones · highlights",
-      "source": "Forbes Breaking News · New Horizons display highlights",
-      "url": "https://www.youtube.com/watch?v=fDYrgSR5NF0",
-      "youtubeId": "fDYrgSR5NF0",
-      "stats": "65-second highlights",
-      "notes": "Landscape display-only highlights, sampled from the first frame through the final wide shot; official full replay awaiting cue verification. Organizer confirmed the largest aerial fireworks shell record."
+      "type": "Fireworks & drones",
+      "source": "DRM News · New Horizons display replay",
+      "url": "https://www.youtube.com/watch?v=22zY-N19z_s",
+      "youtubeId": "22zY-N19z_s",
+      "stats": "13 min 30 sec",
+      "notes": "Extended replay of the opening performance, drone formations, coastline fireworks and finale, replacing the short highlight. Organizer confirmed the largest aerial fireworks shell record.",
+      "endSeconds": 810
     },
     {
       "id": "abu-dhabi",
@@ -286,6 +287,32 @@
       "endSeconds": 825,
       "notes": "Full coastal display from an aerial vantage point, sampled at its first bursts, throughout and at the finale.",
       "stats": "10 min 20 sec"
+    },
+    {
+      "id": "edinburgh",
+      "city": "Edinburgh",
+      "country": "Scotland, United Kingdom",
+      "time": "2027-01-01T00:00:00Z",
+      "type": "Fireworks & castle projections",
+      "source": "The Edinburgh Reporter · local Hogmanay footage",
+      "url": "https://www.youtube.com/watch?v=R5mSIgdc78A&t=3s",
+      "youtubeId": "R5mSIgdc78A",
+      "endSeconds": 410,
+      "notes": "Local reporting of the castle display, timed to the first bursts and ending before the channel logo.",
+      "stats": "6 min 47 sec"
+    },
+    {
+      "id": "lisbon",
+      "city": "Lisbon",
+      "country": "Portugal",
+      "time": "2027-01-01T00:00:00Z",
+      "type": "Fireworks",
+      "source": "POV Tours · aerial footage of Tagus River",
+      "url": "https://www.youtube.com/watch?v=_p0muiHVQtM&t=525s",
+      "youtubeId": "_p0muiHVQtM",
+      "endSeconds": 1168,
+      "notes": "Aerial view of the midnight fireworks over the Tagus River, from the beginning through the finale. Earlier countdown drone performance omitted.",
+      "stats": "10 min 43 sec"
     }
   ],
   "excludedShows": [
